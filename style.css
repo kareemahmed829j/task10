@@ -1,0 +1,15 @@
+.cards{
+    border: solid;
+    width: max-content;
+    margin-bottom: 50px;
+       height: max-content;
+}
+.cards h2{
+    color: red;
+    font-size: 30px;
+    padding: 0px;
+    margin: 0px;
+}
+.cards p{
+color:#808080;
+}
